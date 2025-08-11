@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Libre+Baskerville:wght@700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Four card feature section</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  *{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    
+  }
+
+    body {
+      font-family: poppins, sans-serif;
+      margin: 0 auto;
+      padding: 0;
+    
+      text-align: center;
+      font-size: 15px;
+       background-color: rgb(249, 252, 255);
+     
+    }
+    header {
+      text-align: center;
+      padding: 2rem 0;
+     
+      line-height: 1.5;
+      width: 50%;
+     color: hsl(212, 6%, 44%);
+      margin: 0 auto;
+    }
+    .light{
+      font-weight: 200;
+      
+    }
+    .redcard {
+      border-top:5px solid hsl(0, 93%, 47%);
+     grid-column: 2/3;
+      grid-row: 1/2;
+    }
+    .bluecard {
+      border-top:5px solid hsl(160, 71%, 77%);
+      grid-row:1/3;
+      grid-column: 1/2;
+      transform: translateY(50%);
+      
+    }
+    .yellowcard {
+      border-top:5px solid hsl(43, 84%, 65%);
+      grid-column: 2/3;
+      grid-row: 2/3;
+    }
+    .greencard {
+      border-top:5px solid hsl(234, 74%, 76%);
+       grid-row:1/3;
+      grid-column: 3/4;
+      transform: translateY(50%);
+    }
+    .card {
+      width: 350px;
+      height: 250px;
+      margin: 1rem auto;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow:5px 5px 10px rgba(0, 0, 0, 0.1);
+      text-align: left;
+      color:hsl(234, 12%, 34%);
+      background-color: hsl(0, 0%, 100%);
+      
+    }
+    .card img{
+      margin-left: 230px;
+      margin-top:20px;
+    }
+    .card p{
+      color: hsl(212, 6%, 44%);
+    }
+
+    .container {
+      max-width: 1200px;
+    display:grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   grid-row: 1fr 1fr;
+    grid-gap:1px;
+    margin: 0 auto;
+    }
+
+
+    @media screen and (max-width: 768px) {
+     body{
+      font-size: 14px;
+      background-color: hsl(0, 14%, 97%);
+      
+     }
+     .container{
+      display: block;
+      margin: 0 auto;
+     }
+     header {
+      width: 90%;
+      padding: 1rem;
+     }
+      .card {
+      
+        padding-top:2rem;
+        background-color: white;
+      }
+     .greencard{
+      transform:translateY(0);
+      
+     }
+      .yellowcard{
+       transform: translateY(0);
+       
+      }
+   
+      .card img{
+       
+        margin-top:35px;
+      }
+     
+      .bluecard{
+        transform: translateY(0);
+      }
+      
+    }
+      @media screen and (max-width: 1220px) {
+        .container{
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          flex-wrap: wrap;
+        }
+        .greencard{
+            
+          transform: translateY(0);
+    
+        }
+
+      body{
+        background-color: rgb(249, 252, 255);
+      }
+      
+      .card{
+        background-color: white;
+      }
+     .bluecard{
+       
+       transform: translateY(0);
+      }
+    }
+   
+        
+  </style>
+</head>
+<body>
+  <header>
+  <h1 class="light">Reliable, efficient delivery</h1>
+ <h1> Powered by Technology</h1> 
+   <p class="light"> Our Artificial Intelligence powered tools use millions of project data points 
+  to ensure that your project is successful</p>
+</header>
+
+<div class="container">
+
+  <div class="bluecard card">
+    
+    <h2>Supervisor</h2>
+    <p>Monitors activity to identify project roadblocks</p>
+    <img src="./images/icon-supervisor.svg" alt="Supervisor Icon">
+  </div>
+
+  <div class="redcard card">
+   
+    <h2>Team Builder</h2>
+    <p>Scans our talent network to create the optimal team for your project</p>
+     <img src="./images/icon-team-builder.svg" alt="Team Builder Icon">
+  </div>
+
+  <div class="yellowcard card">
+   
+    <h2>Karma</h2>
+    <p>Regularly evaluates our talent to ensure quality</p>
+     <img src="./images/icon-karma.svg" alt="Karma Icon">
+  </div>
+
+  <div class="greencard card">
+    
+    <h2>Calculator</h2>
+    <p>Uses data from past projects to provide better delivery estimates</p>
+    <img src="./images/icon-calculator.svg" alt="Calculator Icon">
+  </div>
+
+</div>
+ 
+
+  
+  <footer>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Your Name Here</a>.
+    </p>
+  </footer>
+</body>
+</html>
